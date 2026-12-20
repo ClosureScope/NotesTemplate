@@ -12,6 +12,7 @@
     custom-font: (font-code, font-hei),
   ),
 )
+#set math.equation(numbering: none)
 
 = 第一章
 == 第一节
